@@ -2,7 +2,7 @@
   "name": "@regenic/telegram-connector",
   "version": "0.1.0",
   "description": "Local-first Telegram user-client connector for Regenic, powered by TDLib.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "engines": {
     "node": ">=20"
